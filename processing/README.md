@@ -5,14 +5,14 @@ RawItem (выход сборщиков) → Item (запись в БД) + таб
 
 ## Запуск
 
-pip install pydantic rapidfuzz pandas pytest
+pip install pydantic rapidfuzz pandas pytest
 
 python -m processing.cli --jsonl telegram_raw_initial.jsonl --pdf
 vacancies.pdf --out out/
 
 pytest
 
-
+
 
 В out/: items.csv, rejected.csv, duplicates.csv, labeling_sample.csv (до
 100 записей для ручной разметки), quality_report.md. Для PDF
